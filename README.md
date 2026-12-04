@@ -38,7 +38,7 @@ C'est le remake mobile de mon projet C++/SFML de 1re année ([Projet_Encap](http
 
 ## Ouvrir le projet
 
-1. Ouvre le dossier avec **Unity 6000.3.21f1** (modèle Universal 2D).
+1. Ouvre le dossier avec **Unity 6000.6.12f1** (URP).
 2. Menu **Catch The Treasure → 1. Créer la scène de jeu**.
 3. Mets la vue Game en résolution portrait (par ex. 1080x1920) et clique sur **Play**. Au clavier : ZQSD ou les flèches.
 4. Pour un build Windows : **Catch The Treasure → 3. Créer le .exe Windows**. Pour Android : *Build Profiles → Android*.
